@@ -3,8 +3,8 @@ const appointmentLinks = [
   // OWNER QUICK EDITS
   // Edit labels and links below. Add or remove buttons as needed.
   // ===========================================================
-  { enabled: true, label: "Wednesday November 18th Buyer Appointment Schedule", href: "https://www.signupgenius.com/go/9040449A9AF2EA6FB6-67645594-wednesday#/", external: true },
-  { enabled: true, label: "Thursday November 19th Buyer Appointment Schedule", href: "https://www.signupgenius.com/go/9040449A9AF2EA6FB6-67645593-thursday#/", external: true }
+  { enabled: true, label: "Wednesday December 2nd Buyer Appointment Schedule", href: "https://www.signupgenius.com/go/9040449A9AF2EA6FB6-67880190-wednesday#/", external: true },
+  { enabled: true, label: "Thursday December 3rd Buyer Appointment Schedule", href: "https://www.signupgenius.com/go/9040449A9AF2EA6FB6-67880198-thursday#/", external: true }
 ];
 
 const siteData = {
